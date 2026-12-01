@@ -4,10 +4,8 @@
 
 **2.5D пиксельная песочница-выживание на Python и Pygame**
 
-![Python](https://shields.io)
-![Pygame](https://shields.io)
-![Version](https://shields.io)
-![Language](https://shields.io)
+<img width="927" height="218" alt="image" src="https://github.com/user-attachments/assets/fb0c3ae0-cd90-4c14-a812-ba785de760ba" />
+
 
 *Исследуйте процедурно сгенерированный мир, добывайте ресурсы, стройте убежище и переживите суровую ночь.*
 
