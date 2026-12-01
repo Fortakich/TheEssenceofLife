@@ -4,8 +4,7 @@
 
 **2.5D пиксельная песочница-выживание на Python и Pygame**
 
-<img width="927" height="218" alt="image" src="https://github.com/user-attachments/assets/fb0c3ae0-cd90-4c14-a812-ba785de760ba" />
-
+<img width="1600" height="894" alt="image" src="https://github.com/user-attachments/assets/3aaa4f42-65aa-4ff2-9128-c0e8bdab3af0" />
 
 *Исследуйте процедурно сгенерированный мир, добывайте ресурсы, стройте убежище и переживите суровую ночь.*
 
