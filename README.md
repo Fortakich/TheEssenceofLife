@@ -68,7 +68,6 @@ python main.py
 ```text
 TheEssenceofLife/
 ├── main.py          # Основной игровой цикл, генерация мира, физика, логика UI и рендер
-├── assets.py        # Загрузка спрайтов, шрифтов, генерация света/теней и рецепты крафта
 ├── savegame.json    # Файл сохранения мира (создаётся автоматически при нажатии F5)
 └── texture/         # Папка со всеми пиксельными спрайтами
     ├── Bonfire/     # Анимации костра
@@ -99,5 +98,5 @@ TheEssenceofLife/
 ---
 
 <div align="center">
-  <sub>Python</sub>
+  <sub>Fortaki Python</sub>
 </div>
